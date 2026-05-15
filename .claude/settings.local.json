@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /home/julil/cursos_claude -name \".git\" -maxdepth 3 -type d 2>/dev/null)",
+      "Read(//home/julil/cursos_claude/**)"
+    ]
+  }
+}
